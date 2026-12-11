@@ -13,11 +13,11 @@
       # trailing counter ("preview_02"), while the filename keeps the dot
       # ("preview.02"). Until we add an auto-bump workflow, keep both forms
       # in lockstep when editing by hand.
-      version = "0.2026.12.02.08.21.preview.02";
-      versionPath = "0.2026.12.02.08.21.preview_02";
+      version = "0.2026.12.09.08.19.preview.01";
+      versionPath = "0.2026.12.09.08.19.preview_01";
       hashes = {
-        amd64 = "sha256-MTa8Lamy85TQMU5JEb5hbP/PtQiLxXAwCB1BJaD4+fM=";
-        arm64 = "sha256-y+VJNBmaKjR6OxmIbeIwzmDYPTaaygQAo2RaW8wcY+c=";
+        amd64 = "sha256-E1Ywk9etbjxURNExnnF3NE4ttoOQiZCoTlteZ6hMDfE=";
+        arm64 = "sha256-ebqfOSBOf+179CPAoT+liwwuk6GfaMcUv6JFZfv4GYY=";
       };
 
       systemToDeb = {
